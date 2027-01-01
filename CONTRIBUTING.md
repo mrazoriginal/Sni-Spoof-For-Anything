@@ -8,11 +8,11 @@ Contributions to improve clarity, correctness, accessibility, and translation qu
 
 - Keep instructions provider-neutral unless a section is explicitly labelled as provider-specific.
 - Prefer official documentation as the source for technical claims.
-- Do not describe MeshGate as a new VPN protocol or a VPN service.
-- Keep gateway and client roles distinct.
-- Do not claim that all devices support exit-node hosting.
+- Do not describe SNI Spoof for Anything as a new VPN protocol or a VPN service. It is documentation for a setup on your own VPS.
+- Never add real values: no UUIDs, domains, secret paths, panel links, subscription links, server IPs, private keys, or working client configs. Generic examples only (`t.example.dpdns.org`, `<clean-ip>`, `<secret-path>`).
+- Label test results with the ISP/firewall and date tested. Do not claim any method is unfilterable or permanent.
 - Preserve the English-first, Persian-second document structure.
-- Include an English return link near the beginning of every language section.
+- Include a Persian link near the beginning of every English document and an English return link near the beginning of every Persian section.
 - Keep both language versions technically equivalent.
 - Keep commands, configuration values, and URLs identical across both languages.
 - Clearly label assumptions and platform/version dependencies.
@@ -20,8 +20,8 @@ Contributions to improve clarity, correctness, accessibility, and translation qu
 ## Visual contributions
 
 - Submit original visuals or materials that you have permission to use.
-- Do not submit fabricated screenshots of Tailscale or operating-system interfaces.
-- Application screenshots must represent real, identified versions.
+- Diagrams must use generic example values only — never real domains, paths, UUIDs, IPs of your server, or panel/subscription links.
+- Do not submit screenshots showing panel Security/Advanced tabs, keys, or account details.
 - Include attribution and licensing information for third-party materials.
 
 ## Pull requests
@@ -47,12 +47,11 @@ A useful pull request should:
 
 - دستورالعمل‌ها را مستقل از ارائه‌دهنده نگه دارید، مگر اینکه یک بخش صراحتاً مخصوص ارائه‌دهنده‌ای خاص باشد.
 - برای ادعاهای فنی، مستندات رسمی را در اولویت قرار دهید.
-- MeshGate را پروتکل VPN جدید یا سرویس VPN معرفی نکنید.
-- نقش دروازه و کلاینت را از یکدیگر جدا نگه دارید.
-- ادعا نکنید که تمام دستگاه‌ها از میزبانی Exit Node پشتیبانی می‌کنند.
+- SNI Spoof for Anything را پروتکل VPN جدید یا سرویس VPN معرفی نکنید. این پروژه مستندات راه‌اندازی روی VPS خودتان است.
+- هرگز مقادیر واقعی اضافه نکنید: بدون UUID، دامنه، مسیر مخفی، لینک پنل، لینک اشتراک، IP سرور، کلید خصوصی یا کانفیگ مشتریِ کارآمد. فقط مثال‌های عمومی (`t.example.dpdns.org`، `<clean-ip>`، `<secret-path>`).
+- نتایج آزمایش را با نام ISP/فایروال و تاریخ آزمایش مشخص کنید. ادعا نکنید هیچ روشی غیرقابل‌فیلتر یا دائمی است.
 - ساختار انگلیسی در ابتدا و فارسی در ادامه را حفظ کنید.
-- در بالای هر سند، لینک رفتن به نسخه فارسی قرار دهید.
-- در ابتدای هر بخش فارسی، لینک بازگشت به انگلیسی قرار دهید.
+- در بالای هر سند انگلیسی لینک فارسی و در ابتدای هر بخش فارسی لینک بازگشت به انگلیسی قرار دهید.
 - هر دو نسخه زبانی باید از نظر فنی معادل باشند.
 - دستورها، مقادیر پیکربندی و URLها را در هر دو زبان یکسان نگه دارید.
 - فرضیات و وابستگی به پلتفرم یا نسخه را به‌وضوح مشخص کنید.
@@ -60,18 +59,16 @@ A useful pull request should:
 ## مشارکت‌های تصویری
 
 - تصاویر اصلی یا مواردی را ارسال کنید که اجازه استفاده از آن‌ها را دارید.
-- اسکرین‌شات ساختگی از رابط Tailscale یا سیستم‌عامل ارسال نکنید.
-- اسکرین‌شات‌های برنامه باید مربوط به نسخه‌های واقعی و مشخص باشند.
+- نمودارها فقط باید مقادیر مثال عمومی داشته باشند — هرگز دامنه، مسیر، UUID، IP سرور شما یا لینک پنل/اشتراک واقعی نه.
+- اسکرین‌شات از تب‌های Security/Advanced پنل، کلیدها یا جزئیات حساب ارسال نکنید.
 - برای محتوای شخص ثالث، اطلاعات انتساب و مجوز را درج کنید.
 
 ## Pull Request
 
 یک Pull Request مناسب باید:
 
-۱. مشکل موردنظر را توضیح دهد.  
-۲. اسناد تحت تأثیر را مشخص کند.  
-۳. تغییرات معادل انگلیسی و فارسی را شامل شود.  
-۴. برای تغییرات فنی، منابع رسمی ارائه کند.  
+۱. مشکل موردنظر را توضیح دهد.
+۲. اسناد تحت تأثیر را مشخص کند.
+۳. تغییرات معادل انگلیسی و فارسی را شامل شود.
+۴. برای تغییرات فنی، منابع رسمی ارائه کند.
 ۵. دستورها یا تغییرات پیکربندی نیازمند بررسی را مشخص کند.
-
----
