@@ -1,3 +1,5 @@
+![SNI Spoof for Anything logo](images/logo.jpg)
+
 # روش SNI برای صاحبان VPS — مستندات
 
 [English](README.md)
@@ -8,21 +10,11 @@
 
 ## چه چیزی الان کار می‌کند
 
-سه اینباند VLESS روی یک VPS:
+![Architecture: phone with Patt dialMode decoy, clean IP, VPS with WS-TLS 2053, Reality 443, XHTTP 8443](images/architecture.jpg)
 
-| اینباند | پورت | شکل | نقش |
-|---|---|---|---|
-| `Vless-WS-TLS` | 2053 | VLESS + WebSocket + TLS، آدرس IP تمیز، decoy در Patt با `dialMode` | **روش اصلی: روش SNI** |
-| `VLESS-TCP-REALITY` | 443 | VLESS + RAW TCP + Reality + Vision | خروجی پایدار، هاپ دوم زنجیره |
-| `Vless-XHTTP-REALITY` | 8443 | VLESS + XHTTP + Reality، stream-up | اینباند آزمایشی |
+![Line results: WS-TLS SNI method, TCP Reality and XHTTP Reality on Haraval and Irancell firewalls](images/line-results.jpg)
 
-نتایج آزمایش روی خطوط:
-
-| اینباند | مستقیم Haraval firewall | مستقیم Irancell firewall | در زنجیره پروکسی |
-|---|---|---|---|
-| روش SNI با WS-TLS | ✅ کار می‌کند | ✅ کار می‌کند | ✅ کار می‌کند |
-| TCP Reality | ❌ فیلتر | ✅ کار می‌کند | ✅ کار می‌کند |
-| XHTTP Reality | ❌ در آزمایش‌ها مرده | ✅ کار می‌کند | ✅ کار می‌کند |
+هر سه اینباند در زنجیره پروکسی هم کار می‌کنند.
 
 پشتیبان‌ها وقتی مستقیم می‌میرد: [MeshGate](https://github.com/mrazoriginal/MeshGate-VPN) (خروجی [Tailscale](https://tailscale.com)) و زنجیره پروکسی عادی. ببینید [پشتیبان‌ها](docs/05-backups-meshgate-and-chain.fa.md).
 

@@ -1,3 +1,5 @@
+![SNI Spoof for Anything logo](images/logo.jpg)
+
 # VPS SNI Method — Documentation
 
 [فارسی — نسخه فارسی](README.fa.md)
@@ -12,21 +14,11 @@ A documentation project for **VPS owners** who want a hard-to-filter VPN setup o
 
 ## What works now
 
-Three VLESS inbounds on one VPS:
+![Architecture: phone with Patt dialMode decoy, clean IP, VPS with WS-TLS 2053, Reality 443, XHTTP 8443](images/architecture.jpg)
 
-| Inbound | Port | Shape | Role |
-|---|---|---|---|
-| `Vless-WS-TLS` | 2053 | VLESS + WebSocket + TLS, clean-IP address, Patt `dialMode` decoy | **Main method: the SNI method** |
-| `VLESS-TCP-REALITY` | 443 | VLESS + RAW TCP + Reality + Vision flow | Stable exit, chain second hop |
-| `Vless-XHTTP-REALITY` | 8443 | VLESS + XHTTP + Reality, stream-up | Test inbound |
+![Line results: WS-TLS SNI method, TCP Reality and XHTTP Reality on Haraval and Irancell firewalls](images/line-results.jpg)
 
-Tested line results (Haraval firewall vs Irancell firewall):
-
-| Inbound | Haraval firewall direct | Irancell firewall direct | In proxy chain |
-|---|---|---|---|
-| WS-TLS SNI method | ✅ Works | ✅ Works | ✅ Works |
-| TCP Reality | ❌ Filtered | ✅ Works | ✅ Works |
-| XHTTP Reality | ❌ Dead in tests | ✅ Works | ✅ Works |
+All three inbounds also work in a proxy chain.
 
 Backups when direct dies: [MeshGate](https://github.com/mrazoriginal/MeshGate-VPN) ([Tailscale](https://tailscale.com) exit node) and a normal proxy chain. See [Backups](docs/05-backups-meshgate-and-chain.md).
 

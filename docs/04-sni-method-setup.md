@@ -33,6 +33,8 @@ Use `188.114.99.0` as the clean-IP starting point / scan range for your line, wi
 
 ## Step 2 — Set the clean IP as External Proxy
 
+![External Proxy example: remark, dest clean IP, port 2053, forceTls tls](../images/external-proxy.jpg)
+
 In current [3X-UI](https://github.com/MHSanaei/3x-ui) versions this has no UI field; it lives in the Advanced tab JSON.
 
 1. Panel → Inbounds → `Vless-WS-TLS` → Edit → **Advanced** tab.
@@ -57,6 +59,8 @@ This only changes the address written into generated config links. It does not p
 **Verify:** update subscription in Patt; a config named with `SNI-WS` appears, addressed to the clean IP, SNI/Host still your `t` domain.
 
 ## Step 3 — Append the Patt decoy parameter
+
+![Patt steps: update subscription, append dialMode decoy, connect direct with chain off](../images/patt-steps.jpg)
 
 1. In Patt, clone/edit the `SNI-WS` config.
 2. Append exactly, capital D:

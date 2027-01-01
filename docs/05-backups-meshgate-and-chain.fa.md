@@ -4,6 +4,8 @@
 
 روش‌های مستقیم می‌میرند. این دو پشتیبان وقتی روش اصلی را درست می‌کنید وصل نگه‌تان می‌دارند. هیچ‌کدام جای آن را نمی‌گیرند: MeshGate پشتیبان گره خروجی است، زنجیره به هاپ اولی وابسته است که کنترلش نمی‌کنید.
 
+![Backups: MeshGate Tailscale exit node and proxy chain with resistant first hop and VPS second hop](../images/backups.jpg)
+
 ## پشتیبان ۱ — MeshGate (گره خروجی Tailscale)
 
 MeshGate در مخزن خودش مستند است: [mrazoriginal/MeshGate-VPN](https://github.com/mrazoriginal/MeshGate-VPN). آنجا دنبالش کنید؛ خلاصه ایده:

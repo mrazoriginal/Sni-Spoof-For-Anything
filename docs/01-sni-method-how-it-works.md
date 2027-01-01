@@ -18,9 +18,7 @@ That is why a standard Reality config can be dead on Haraval firewall, alive on 
 
 ## What DPI sees
 
-- A TLS connection to an IP, SNI = your domain, ALPN `http/1.1`, browser-like fingerprint (`chrome` uTLS).
-- Encrypted WebSocket traffic after the handshake.
-- It does **not** see: VLESS UUID, WebSocket path, inner destinations (with sniffing/route rules on the server side only).
+![What DPI sees and what stays hidden: TLS to clean IP, SNI, ALPN http/1.1, hidden VLESS UUID, secret WebSocket path, inner destinations](../images/what-dpi-sees.jpg)
 
 Compare Reality: the handshake impersonates a big site's TLS, but the destination IP, SNI, and shape together can still be classified, especially when the SNI does not match the IP owner (for example a Google name on a cloud VPS IP). Consistency matters: name, certificate, IP owner, and shape should tell one plausible story.
 

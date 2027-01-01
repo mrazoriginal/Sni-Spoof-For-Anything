@@ -4,6 +4,8 @@
 
 Goal: your own domain, DNS you control, and a real certificate for the `t` subdomain used by the WS-TLS inbound.
 
+![Domain and certificate: DigitalPlat free dpdns.org domain, Cloudflare DNS only, Let's Encrypt certificate on VPS](../images/domain-certificate.jpg)
+
 ## Prerequisites
 
 - A VPS with a public IPv4 address and root/sudo SSH access.

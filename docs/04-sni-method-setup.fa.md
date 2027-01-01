@@ -32,6 +32,8 @@ dialMode=Decoy222.auto.chatgpt.com
 
 ## گام ۲ — IP تمیز را External Proxy بگذارید
 
+![External Proxy example: remark, dest clean IP, port 2053, forceTls tls](../images/external-proxy.jpg)
+
 در نسخه‌های فعلی [3X-UI](https://github.com/MHSanaei/3x-ui) این فیلد UI ندارد؛ در JSON تب Advanced زندگی می‌کند.
 
 1. پنل ← Inbounds ← `Vless-WS-TLS` ← Edit ← تب **Advanced**.
@@ -56,6 +58,8 @@ dialMode=Decoy222.auto.chatgpt.com
 **بررسی:** اشتراک را در Patt به‌روز کنید؛ کانفیگی با نام `SNI-WS` ظاهر شود، آدرسش IP تمیز، SNI/Host هنوز دامنه `t` شما.
 
 ## گام ۳ — پارامتر decoy در Patt را اضافه کنید
+
+![Patt steps: update subscription, append dialMode decoy, connect direct with chain off](../images/patt-steps.jpg)
 
 1. در Patt کانفیگ `SNI-WS` را کلون/ویرایش کنید.
 2. دقیقاً اضافه کنید، D بزرگ:

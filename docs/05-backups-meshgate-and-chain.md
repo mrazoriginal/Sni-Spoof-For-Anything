@@ -4,6 +4,8 @@
 
 Direct methods die. These two backups keep you connected while you fix the main method. Neither replaces it: MeshGate is an exit-node backup, the chain depends on a first hop you do not control.
 
+![Backups: MeshGate Tailscale exit node and proxy chain with resistant first hop and VPS second hop](../images/backups.jpg)
+
 ## Backup 1 — MeshGate (Tailscale exit node)
 
 MeshGate is documented in its own repository: [mrazoriginal/MeshGate-VPN](https://github.com/mrazoriginal/MeshGate-VPN). Follow it there; summary of the idea:

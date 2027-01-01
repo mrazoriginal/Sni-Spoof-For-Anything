@@ -4,6 +4,8 @@
 
 هدف: دامنه خودتان، DNS تحت کنترل شما و گواهی واقعی برای زیردامنه `t` که اینباند WS-TLS استفاده می‌کند.
 
+![Domain and certificate: DigitalPlat free dpdns.org domain, Cloudflare DNS only, Let's Encrypt certificate on VPS](../images/domain-certificate.jpg)
+
 ## پیش‌نیازها
 
 - VPS با IPv4 عمومی و دسترسی SSH با root/sudo.

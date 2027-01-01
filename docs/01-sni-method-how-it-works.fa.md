@@ -18,9 +18,7 @@ DPI فقط IP را مسدود نمی‌کند. اتصال را با **شکل** �
 
 ## DPI چه می‌بیند
 
-- اتصال TLS به یک IP، SNI برابر دامنه شما، ALPN برابر `http/1.1`، اثرانگشت شبیه مرورگر (`chrome` uTLS).
-- ترافیک رمز‌شده وب‌سوکت بعد از هندشیک.
-- نمی‌بیند: UUID در VLESS، مسیر وب‌سوکت، مقصدهای داخلی.
+![What DPI sees and what stays hidden: TLS to clean IP, SNI, ALPN http/1.1, hidden VLESS UUID, secret WebSocket path, inner destinations](../images/what-dpi-sees.jpg)
 
 در Reality هندشیک TLS سایت بزرگی را تقلید می‌کند، اما IP مقصد، SNI و شکل با هم هنوز قابل طبقه‌بندی‌اند، مخصوصاً وقتی SNI با صاحب IP جور نیست. سازگاری مهم است: نام، گواهی، صاحب IP و شکل باید یک داستان باورپذیر بگویند.
 
