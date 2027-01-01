@@ -73,6 +73,30 @@ dialMode=Decoy222.auto.chatgpt.com
 
 A same-hour success proves little; shapes get classified. Use the config normally and retest at 24h and 48h, peak hour included, Haraval firewall and Irancell firewall separately. Surviving 48h on your line is the pass mark. If it dies, change one variable at a time: clean IP first, then decoy name class, then path. Do not rebuild everything at once.
 
+
+## Clean combos — tested address + dialMode pairs
+
+Add all of these as External Proxy entries on the WS-TLS inbound (port 2053, Force TLS `tls`). Use the remark exactly: it tells you which `dialMode` to append manually in Patt after updating subscription. Test each direct on your line and keep the survivors; clean combos die and are per-ISP.
+
+| Address | dialMode | Remark |
+|---|---|---|
+| `188.114.99.0` | `Decoy222.auto.chatgpt.com` | `SNI-188-dialMode-chatgpt` |
+| `188.114.99.0` | `Decoy222.auto.hcaptcha.com` | `SNI-188-dialMode-hcaptcha` |
+| `images.chesscomfiles.com` | `Decoy222.auto.images.chesscomfiles.com` | `SNI-chesscom-dialMode-chesscomfiles` |
+| `grok.com` | `Decoy222.auto.grok.com` | `SNI-grok-dialMode-grok` |
+| `chatgpt.com` | `Decoy222.auto.chatgpt.com` | `SNI-chatgpt-dialMode-chatgpt` |
+| `162.159.229.194` | `Decoy222.auto.hcaptcha.com` | `SNI-162-229-dialMode-hcaptcha` |
+| `103.21.244.78` | `Decoy222.auto.hcaptcha.com` | `SNI-103-244-dialMode-hcaptcha` |
+| `198.41.211.129` | `Decoy222.auto.hcaptcha.com` | `SNI-198-41-dialMode-hcaptcha` |
+| `162.159.0.83` | `Decoy222.auto.hcaptcha.com` | `SNI-162-0-dialMode-hcaptcha` |
+| `108.162.195.120` | `Decoy222.auto.hcaptcha.com` | `SNI-108-162-dialMode-hcaptcha` |
+
+Template link shape (replace UUID, domain, and path with your own):
+
+```text
+vless://<uuid>@<address>:2053?encryption=none&security=tls&sni=t.example.dpdns.org&fp=chrome&alpn=http%2F1.1&dialMode=Decoy222.auto.<decoy>&type=ws&host=t.example.dpdns.org&path=%2F<secret-path>#<remark>
+```
+
 ## Step 5 — When the clean IP dies
 
 1. Test a spare clean IP from your line.

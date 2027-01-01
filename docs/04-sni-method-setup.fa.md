@@ -72,6 +72,29 @@ dialMode=Decoy222.auto.chatgpt.com
 
 موفقیت همان ساعت کم ثابت می‌کند؛ شکل‌ها طبقه‌بندی می‌شوند. کانفیگ را عادی استفاده و در ۲۴ و ۴۸ ساعت، ساعت اوج شامل، Haraval firewall و Irancell firewall جدا دوباره آزمایش کنید. بقای ۴۸ ساعته روی خط شما معیار قبولی است. اگر مرد، هر بار یک متغیر عوض کنید: اول IP تمیز، بعد کلاس نام decoy، بعد مسیر. همه را با هم بازسازی نکنید.
 
+## ترکیب‌های تمیز — جفت‌های آزمایش‌شده آدرس + dialMode
+
+همه این‌ها را به‌عنوان ورودی External Proxy روی اینباند WS-TLS اضافه کنید (پورت 2053، Force TLS برابر `tls`). remark را دقیق استفاده کنید: می‌گوید بعد از به‌روزرسانی اشتراک کدام `dialMode` را دستی در Patt اضافه کنید. هر کدام را مستقیم روی خط‌تان آزمایش کنید و بازمانده‌ها را نگه دارید؛ ترکیب‌های تمیز می‌میرند و برای هر ISP جدا هستند.
+
+| آدرس | dialMode | Remark |
+|---|---|---|
+| `188.114.99.0` | `Decoy222.auto.chatgpt.com` | `SNI-188-dialMode-chatgpt` |
+| `188.114.99.0` | `Decoy222.auto.hcaptcha.com` | `SNI-188-dialMode-hcaptcha` |
+| `images.chesscomfiles.com` | `Decoy222.auto.images.chesscomfiles.com` | `SNI-chesscom-dialMode-chesscomfiles` |
+| `grok.com` | `Decoy222.auto.grok.com` | `SNI-grok-dialMode-grok` |
+| `chatgpt.com` | `Decoy222.auto.chatgpt.com` | `SNI-chatgpt-dialMode-chatgpt` |
+| `162.159.229.194` | `Decoy222.auto.hcaptcha.com` | `SNI-162-229-dialMode-hcaptcha` |
+| `103.21.244.78` | `Decoy222.auto.hcaptcha.com` | `SNI-103-244-dialMode-hcaptcha` |
+| `198.41.211.129` | `Decoy222.auto.hcaptcha.com` | `SNI-198-41-dialMode-hcaptcha` |
+| `162.159.0.83` | `Decoy222.auto.hcaptcha.com` | `SNI-162-0-dialMode-hcaptcha` |
+| `108.162.195.120` | `Decoy222.auto.hcaptcha.com` | `SNI-108-162-dialMode-hcaptcha` |
+
+شکل لینک قالب (UUID، دامنه و مسیر را با مال خودتان جایگزین کنید):
+
+```text
+vless://<uuid>@<address>:2053?encryption=none&security=tls&sni=t.example.dpdns.org&fp=chrome&alpn=http%2F1.1&dialMode=Decoy222.auto.<decoy>&type=ws&host=t.example.dpdns.org&path=%2F<secret-path>#<remark>
+```
+
 ## گام ۵ — وقتی IP تمیز می‌میرد
 
 1. IP تمیز یدک را از خط‌تان آزمایش کنید.
