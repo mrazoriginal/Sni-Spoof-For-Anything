@@ -6,7 +6,7 @@
 
 نسخه فارسی این مستندات در فایل [README.fa.md](README.fa.md) قرار می‌گیرد. ترجمه فارسی هر سند از بالای همان سند لینک شده است.
 
-A documentation project for **VPS owners** who want a hard-to-filter VPN setup on their own server, tested against real DPI (deep packet inspection) filtering.
+A documentation project for **VPS owners** who want a hard-to-filter VPN setup on their own server, tested against Iran Level DPI (deep packet inspection) filtering.
 
 > **Who is this for?** People who own a VPS and run a panel such as 3X-UI on it. The normal SNI method works too, but running it on your own VPS is the catch that increases speed and control: your own exit, your own domain and certificate, no shared donated relays. If you do not own a VPS, other methods exist for normal users; this repository is not for you.
 
