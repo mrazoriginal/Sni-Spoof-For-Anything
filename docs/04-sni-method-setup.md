@@ -2,7 +2,7 @@
 
 [فارسی — نسخه فارسی](04-sni-method-setup.fa.md)
 
-Prerequisites: [domain + certificate](02-free-domain-and-cert.md) done, [WS-TLS inbound](03-inbounds.md) created and proven in chain mode, PattN or PattNG installed on your phone.
+Prerequisites: [domain + certificate](02-free-domain-and-cert.md) done, [WS-TLS inbound](03-inbounds.md) created and proven in chain mode, [PattN](https://github.com/patterniha/PattN) or [PattNG](https://github.com/patterniha/PattNG) installed on your phone.
 
 ## Step 1 — Find a clean IP
 
@@ -12,9 +12,21 @@ A clean IP is an address your ISP does not block for this shape. Rules:
 - Ping-clean does not prove TLS/WebSocket usable. The real test is the full config connecting and passing traffic.
 - Expect clean IPs to die. Keep a short list of tested spares.
 
+
+### Clean IP we found — and how to find yours
+
+The clean IP used in testing was found by scanning candidate CDN anycast addresses from the test line itself and keeping only addresses that completed the full TLS + WebSocket + traffic test, not just ping. A working clean IP is per-ISP: one found on Haraval firewall may be dead on Irancell firewall and the reverse.
+
+Do not publish a working clean IP in a public repository: publishing burns it for everyone, including you. Find yours like this:
+
+1. Take candidate clean-IP ranges from community clean-IP scanners/tools for your ISP, or addresses your existing resistant configs already use.
+2. Test each candidate as the `SNI-WS` address with your `t` domain SNI/Host and the `dialMode` decoy appended.
+3. Keep only candidates that connect, pass upload + download, and stay stable 10 minutes at peak hour.
+4. Save 3-5 spares privately. When the active one dies, swap `dest` (Step 5) instead of rebuilding.
+
 ## Step 2 — Set the clean IP as External Proxy
 
-In current 3X-UI versions this has no UI field; it lives in the Advanced tab JSON.
+In current [3X-UI](https://github.com/MHSanaei/3x-ui) versions this has no UI field; it lives in the Advanced tab JSON.
 
 1. Panel → Inbounds → `Vless-WS-TLS` → Edit → **Advanced** tab.
 2. Scroll to the bottom, find `externalProxy`.

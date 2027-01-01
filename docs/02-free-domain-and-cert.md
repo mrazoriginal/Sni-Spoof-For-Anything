@@ -8,13 +8,13 @@ Goal: your own domain, DNS you control, and a real certificate for the `t` subdo
 
 - A VPS with a public IPv4 address and root/sudo SSH access.
 - Ports open in the VPS firewall: 80 (certificate issuance), 443, 8443, 2053, your panel port, subscription port.
-- A 3X-UI panel installed (or install it first from its official project; set a panel port and secret base path, keep them private).
+- A [3X-UI](https://github.com/MHSanaei/3x-ui) panel installed (or install it first from its official project; set a panel port and secret base path, keep them private).
 
 ## Step 1 — Register a free domain at DigitalPlat
 
-1. Go to DigitalPlat FreeDomain: `domain.digitalplat.org`.
+1. Go to [DigitalPlat](https://domain.digitalplat.org) FreeDomain: `domain.digitalplat.org`.
 2. Create an account. Real contact details and possibly GitHub verification may be asked.
-3. Register a free delegated subdomain. Prefer **`dpdns.org`** because it is on the Public Suffix List, so Cloudflare accepts it as a real zone.
+3. Register a free delegated subdomain. Prefer **`dpdns.org`** because it is on the Public Suffix List, so [Cloudflare](https://www.cloudflare.com) accepts it as a real zone.
 4. Choose a short random label, not your name or identity. Example shape: `example.dpdns.org` (yours will differ).
 5. Note the term: free domains have an expiry and a renewal window. Put the renewal date in your calendar; a lapsed domain kills the method.
 
@@ -35,7 +35,7 @@ Goal: your own domain, DNS you control, and a real certificate for the `t` subdo
 
 ## Step 3 — Issue the certificate on the VPS
 
-Issue a Let's Encrypt certificate for the `t` subdomain on the VPS itself. Example with certbot standalone (stop anything on port 80 first, or use your panel's ACME flow):
+Issue a [Let's Encrypt](https://letsencrypt.org) certificate for the `t` subdomain on the VPS itself. Example with [certbot](https://certbot.eff.org) standalone (stop anything on port 80 first, or use your panel's ACME flow):
 
 ```bash
 sudo apt update && sudo apt install -y certbot
@@ -44,7 +44,7 @@ sudo certbot certonly --standalone -d t.<your-domain>
 
 Certificate files land under `/etc/letsencrypt/live/t.<your-domain>/` (`fullchain.pem` and `privkey.pem`). If your panel manages certificates in its own directory, copy or issue them there; what matters is the WS-TLS inbound points at the fullchain and privkey files for the `t` name.
 
-Set up renewal so Xray reloads after renewal, for example a certbot deploy hook that restarts x-ui/Xray:
+Set up renewal so [Xray](https://github.com/XTLS/Xray-core) reloads after renewal, for example a certbot deploy hook that restarts x-ui/Xray:
 
 ```bash
 sudo certbot renew --dry-run

@@ -6,7 +6,7 @@ This page exists so you do not spend your nights walking paths already tested de
 
 ## ECH methods ❌
 
-Encrypted Client Hello hides SNI in theory. In practice on the test lines, ECH-based configs were dead. Browser ECH traces can pass while VPN configs still die; do not confuse a browser test with a working config. Panel ECH helpers (Cloudflare dynamic ECH, local ECH keys) do not change this. Leave ECH fields empty.
+Encrypted Client Hello hides SNI in theory. In practice on the test lines, ECH-based configs were dead. Browser ECH traces can pass while VPN configs still die; do not confuse a browser test with a working config. Panel ECH helpers ([Cloudflare](https://www.cloudflare.com) dynamic ECH, local ECH keys) do not change this. Leave ECH fields empty.
 
 ## Fragment / F&F ❌
 
@@ -22,7 +22,7 @@ Pages front: abandoned after testing direction proved wrong for direct-to-VPS go
 
 ## Gcore / CloudFront fronts ⚠️
 
-Gcore: debug/edge reachability suspect-filtered in tests. CloudFront: technically possible (WebSocket distribution, origin tricks), but viewer SNI is visible and blockable, free tier ends and billing begins, origin is plain HTTP unless you add encryption, and every IP rotation means editing the distribution and waiting for deployment. Parked, not recommended as main.
+[Gcore](https://gcore.com): debug/edge reachability suspect-filtered in tests. [CloudFront](https://aws.amazon.com/cloudfront/): technically possible (WebSocket distribution, origin tricks), but viewer SNI is visible and blockable, free tier ends and billing begins, origin is plain HTTP unless you add encryption, and every IP rotation means editing the distribution and waiting for deployment. Parked, not recommended as main.
 
 ## Host automation for `dialMode` ❌
 
@@ -56,7 +56,7 @@ DNS tunneling works when almost nothing else does, at emergency speed, TCP-only,
 
 ## Panel switching for anti-DPI ❌
 
-Hiddify, PasarGuard, S-UI, Marzban and friends do not generate Patt-specific anti-DPI parameters. The resistant part lives client-side in Patt; your panel is the stable exit. Switching panels does not fix filtering and risks your working Reality port.
+[Hiddify](https://github.com/hiddify/Hiddify-Manager), [PasarGuard](https://github.com/PasarGuard/panel), [S-UI](https://github.com/alireza0/s-ui), [Marzban](https://github.com/Gozargah/Marzban) and friends do not generate Patt-specific anti-DPI parameters. The resistant part lives client-side in Patt; your panel is the stable exit. Switching panels does not fix filtering and risks your working Reality port.
 
 ## Outside-Iran testers ⚠️
 

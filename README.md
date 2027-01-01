@@ -6,9 +6,9 @@
 
 نسخه فارسی این مستندات در فایل [README.fa.md](README.fa.md) قرار می‌گیرد. ترجمه فارسی هر سند از بالای همان سند لینک شده است.
 
-A documentation project for **VPS owners** who want a hard-to-filter VPN setup on their own server, tested against Iran Level DPI (deep packet inspection) filtering.
+A documentation project for **VPS owners** who want a hard-to-filter VPN setup on their own server, tested against real DPI (deep packet inspection) filtering.
 
-> **Who is this for?** People who own a VPS and run a panel such as 3X-UI on it. The normal SNI method works too, but running it on your own VPS is the catch that increases speed and control: your own exit, your own domain and certificate, no shared donated relays. If you do not own a VPS, other methods exist for normal users; this repository is not for you.
+> **Who is this for?** People who own a VPS and run a panel such as [3X-UI](https://github.com/MHSanaei/3x-ui) on it. The normal SNI method works too, but running it on your own VPS is the catch that increases speed and control: your own exit, your own domain and certificate, no shared donated relays. If you do not own a VPS, other methods exist for normal users; this repository is not for you.
 
 ## What works now
 
@@ -28,7 +28,7 @@ Tested line results (Haraval firewall vs Irancell firewall):
 | TCP Reality | ❌ Filtered | ✅ Works | ✅ Works |
 | XHTTP Reality | ❌ Dead in tests | ✅ Works | ✅ Works |
 
-Backups when direct dies: [MeshGate](https://github.com/mrazoriginal/MeshGate-VPN) (Tailscale exit node) and a normal proxy chain. See [Backups](docs/05-backups-meshgate-and-chain.md).
+Backups when direct dies: [MeshGate](https://github.com/mrazoriginal/MeshGate-VPN) ([Tailscale](https://tailscale.com) exit node) and a normal proxy chain. See [Backups](docs/05-backups-meshgate-and-chain.md).
 
 ## Read in this order
 

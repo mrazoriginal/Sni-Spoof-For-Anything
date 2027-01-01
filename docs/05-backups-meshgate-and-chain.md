@@ -8,7 +8,7 @@ Direct methods die. These two backups keep you connected while you fix the main 
 
 MeshGate is documented in its own repository: [mrazoriginal/MeshGate-VPN](https://github.com/mrazoriginal/MeshGate-VPN). Follow it there; summary of the idea:
 
-1. Install Tailscale on your VPS.
+1. Install [Tailscale](https://tailscale.com) on your VPS.
 2. Enable IP forwarding, open the needed firewall ports (including UDP 41641 where possible).
 3. Advertise the VPS as an exit node (`tailscale set --advertise-exit-node`).
 4. Approve the exit node in the Tailscale admin console (only the tailnet admin can do this).
@@ -18,7 +18,7 @@ Also use Tailscale for admin SSH to the VPS instead of exposing SSH publicly. Ve
 
 ## Backup 2 — Normal proxy chain
 
-A proxy chain means: your app connects to a resistant **first hop**, and through it to your VPS config as **second hop/exit**. You can make a normal proxy chain in **any V2Ray-compatible app**, for example PattN or PattNG.
+A proxy chain means: your app connects to a resistant **first hop**, and through it to your VPS config as **second hop/exit**. You can make a normal proxy chain in **any V2Ray-compatible app**, for example [PattN](https://github.com/patterniha/PattN) or [PattNG](https://github.com/patterniha/PattNG).
 
 Do it yourself:
 

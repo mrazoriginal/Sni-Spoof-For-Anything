@@ -11,9 +11,9 @@ That is why a standard Reality config can be dead on Haraval firewall, alive on 
 ## The pieces
 
 1. **Clean IP address** — the client dials an IP that your ISP does not block. In the panel this is set as an External Proxy destination, so generated configs carry the clean IP as their address. It only changes the address written into config links; it does not proxy traffic on the server.
-2. **Your own domain + real certificate** — TLS SNI and WebSocket Host are your `t` subdomain (example: `t.example.dpdns.org`), with a real Let's Encrypt certificate for that name. The server can prove it owns the name.
+2. **Your own domain + real certificate** — TLS SNI and WebSocket Host are your `t` subdomain (example: `t.example.dpdns.org`), with a real [Let's Encrypt](https://letsencrypt.org) certificate for that name. The server can prove it owns the name.
 3. **WebSocket transport with secret path** — inside TLS, the client opens a WebSocket to a secret path. Outside observers see a TLS session; the path is encrypted.
-4. **Patt `dialMode` decoy** — in PattN/PattNG, appending `dialMode=Decoy222.auto.chatgpt.com` to the config shapes how the client dials, using a whitelisted decoy name class. This parameter is Patt-specific; panels cannot generate it for you, so it is appended manually.
+4. **Patt `dialMode` decoy** — in [PattN](https://github.com/patterniha/PattN)/PattNG, appending `dialMode=Decoy222.auto.chatgpt.com` to the config shapes how the client dials, using a whitelisted decoy name class. This parameter is Patt-specific; panels cannot generate it for you, so it is appended manually.
 5. **Your VPS as exit** — traffic exits from your own server. That is the speed/control catch versus the normal shared SNI method.
 
 ## What DPI sees
@@ -37,7 +37,7 @@ Compare Reality: the handshake impersonates a big site's TLS, but the destinatio
 
 ## What this method is not
 
-- Not a CDN front: no Cloudflare proxying in the path; DNS record is DNS-only.
+- Not a CDN front: no [Cloudflare](https://www.cloudflare.com) proxying in the path; DNS record is DNS-only.
 - Not ECH: ECH methods were tested dead on the test lines.
 - Not fragment: fragment methods were tested dead on the test lines.
 - Not permanent: clean IPs die, shapes get classified. Keep [backups](05-backups-meshgate-and-chain.md) ready and read [what doesn't work](06-what-doesnt-work.md) before improvising.

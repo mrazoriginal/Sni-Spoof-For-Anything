@@ -2,7 +2,7 @@
 
 [فارسی — نسخه فارسی](03-inbounds.fa.md)
 
-Create three VLESS inbounds in 3X-UI. Values below are exact; replace examples (`t.example.dpdns.org`, `<secret-path>`, `<clean-ip>`) with your own. Generate all keys, UUIDs, and Short IDs fresh in your panel. Never copy keys from screenshots or documents.
+Create three VLESS inbounds in [3X-UI](https://github.com/MHSanaei/3x-ui). Values below are exact; replace examples (`t.example.dpdns.org`, `<secret-path>`, `<clean-ip>`) with your own. Generate all keys, UUIDs, and Short IDs fresh in your panel. Never copy keys from screenshots or documents.
 
 Common to all three: encryption/decryption `none`, address blank (listen all IPs), share address strategy `Inbound listen`, exclude from subscriptions OFF, total flow 0, traffic reset Never, sniffing enabled (`http, tls, quic, fakedns`, routeOnly true), sockopt OFF, no TCP/UDP masks.
 
@@ -16,7 +16,7 @@ Common to all three: encryption/decryption `none`, address blank (listen all IPs
 6. **Sniffing:** enabled, http/tls/quic/fakedns, routeOnly ON.
 7. Add your client. Save.
 
-**Verify:** inbound enabled, Xray running, a plain subscription config for this inbound connects in chain mode first (proves server correctness before direct tests).
+**Verify:** inbound enabled, [Xray](https://github.com/XTLS/Xray-core) running, a plain subscription config for this inbound connects in chain mode first (proves server correctness before direct tests).
 
 ## Inbound 2 — `VLESS-TCP-REALITY`, port 443 (stable exit)
 
