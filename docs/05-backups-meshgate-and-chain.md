@@ -24,7 +24,7 @@ Do it yourself:
 
 1. Get or create a working first-hop config in your app (a config that connects direct on your line today).
 2. Import your VPS Reality config (from your subscription) as the second config.
-3. In the app's chain/dialer settings, set: first hop = the resistant config, second hop = your VPS Reality config. Exact menu names differ per app; look for "chain", "dialerProxy", or "proxy chain".
+3. In the app's proxy chain settings, set: first hop = the resistant config, second hop = your VPS Reality config. Exact menu names differ per app; look for "proxy chain".
 4. Connect. **Verify:** exit IP is your VPS IP, and turning the chain off (VPS config alone) fails or behaves as your direct tests showed.
 
 Important limits:
