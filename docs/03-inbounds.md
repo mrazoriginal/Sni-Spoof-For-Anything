@@ -1,5 +1,7 @@
 # Inbounds — do it yourself
 
+[فارسی — نسخه فارسی](03-inbounds.fa.md)
+
 Create three VLESS inbounds in 3X-UI. Values below are exact; replace examples (`t.example.dpdns.org`, `<secret-path>`, `<clean-ip>`) with your own. Generate all keys, UUIDs, and Short IDs fresh in your panel. Never copy keys from screenshots or documents.
 
 Common to all three: encryption/decryption `none`, address blank (listen all IPs), share address strategy `Inbound listen`, exclude from subscriptions OFF, total flow 0, traffic reset Never, sniffing enabled (`http, tls, quic, fakedns`, routeOnly true), sockopt OFF, no TCP/UDP masks.
@@ -27,7 +29,7 @@ Common to all three: encryption/decryption `none`, address blank (listen all IPs
 6. **Keep REALITY working (RealityWatch):** Replace automatically ON, spares in order `www.amazon.com:443`, `www.microsoft.com:443`, `www.samsung.com:443` (adjust family to your provider story). Avoid targets whose certificate name does not match.
 7. **Sniffing:** standard ON, routeOnly true. Save.
 
-**Verify:** RealityWatch status healthy, target reachable, client connects on mobile or in chain.
+**Verify:** RealityWatch status healthy, target reachable, client connects on Irancell firewall or in chain.
 
 ## Inbound 3 — `Vless-XHTTP-REALITY`, port 8443 (test)
 
@@ -58,6 +60,3 @@ Common to all three: encryption/decryption `none`, address blank (listen all IPs
 
 Next: [SNI method setup](04-sni-method-setup.md).
 
----
-
-[فارسی — نسخه فارسی](03-inbounds.fa.md)

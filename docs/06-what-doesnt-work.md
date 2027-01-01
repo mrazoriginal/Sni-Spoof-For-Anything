@@ -1,6 +1,8 @@
 # What doesn't work — detailed dead paths
 
-This page exists so you do not spend your nights walking paths already tested dead. "Dead" means tested on real filtered lines (fiber + mobile) and failed direct, unless noted. Your line may differ; demand evidence before retrying.
+[فارسی — نسخه فارسی](06-what-doesnt-work.fa.md)
+
+This page exists so you do not spend your nights walking paths already tested dead. "Dead" means tested on real filtered lines (Haraval firewall + Irancell firewall) and failed direct, unless noted. Your line may differ; demand evidence before retrying.
 
 ## ECH methods ❌
 
@@ -64,6 +66,3 @@ Sites like check-host.net test from outside your country. They cannot connect to
 
 Every dead path above shares a flaw: visible/blockable name, mismatched story, extra distinctive bytes, dependence on a third party you do not control, or a parameter that never reaches the client. The working method is boring on purpose: your domain, your certificate, clean IP, standard WebSocket+TLS shape, one Patt decoy parameter, your VPS exit.
 
----
-
-[فارسی — نسخه فارسی](06-what-doesnt-work.fa.md)

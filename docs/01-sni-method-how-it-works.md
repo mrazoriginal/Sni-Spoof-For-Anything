@@ -1,10 +1,12 @@
 # How the SNI method works
 
+[فارسی — نسخه فارسی](01-sni-method-how-it-works.fa.md)
+
 ## The problem in simple words
 
 DPI (deep packet inspection) does not only block IP addresses. It also kills connections by **shape**: how the handshake looks, which SNI (server name) is sent, which port, which protocol fingerprint. A clean VPS IP can still fail direct because the connection shape is recognized and dropped.
 
-That is why a standard Reality config can be dead on fiber, alive on mobile, and alive in a chain — same server, same IP, different shape and path.
+That is why a standard Reality config can be dead on Haraval firewall, alive on Irancell firewall, and alive in a chain — same server, same IP, different shape and path.
 
 ## The pieces
 
@@ -26,7 +28,7 @@ Compare Reality: the handshake impersonates a big site's TLS, but the destinatio
 
 | Piece | If it mismatches |
 |---|---|
-| Clean IP blocked on your ISP | Connection never starts; test per ISP, fiber ≠ mobile |
+| Clean IP blocked on your ISP | Connection never starts; test per ISP, Haraval firewall ≠ Irancell firewall |
 | SNI ≠ certificate name | TLS errors or easy classification |
 | Host header ≠ SNI/domain | WebSocket upgrade rejected or suspicious |
 | ALPN includes `h2` | WebSocket upgrade breaks; use `http/1.1` only |
@@ -42,6 +44,3 @@ Compare Reality: the handshake impersonates a big site's TLS, but the destinatio
 
 Next: [Free domain and certificate](02-free-domain-and-cert.md).
 
----
-
-[فارسی — نسخه فارسی](01-sni-method-how-it-works.fa.md)

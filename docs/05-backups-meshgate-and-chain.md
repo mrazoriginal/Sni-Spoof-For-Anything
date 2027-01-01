@@ -1,5 +1,7 @@
 # Backups: MeshGate and proxy chain
 
+[فارسی — نسخه فارسی](05-backups-meshgate-and-chain.fa.md)
+
 Direct methods die. These two backups keep you connected while you fix the main method. Neither replaces it: MeshGate is an exit-node backup, the chain depends on a first hop you do not control.
 
 ## Backup 1 — MeshGate (Tailscale exit node)
@@ -40,6 +42,3 @@ Important limits:
 | Admin access to VPS needed | Tailscale SSH, never public SSH if avoidable |
 | Everything direct dead | Chain first, then fix clean IP/shape with time pressure off |
 
----
-
-[فارسی — نسخه فارسی](05-backups-meshgate-and-chain.fa.md)

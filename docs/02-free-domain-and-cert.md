@@ -1,5 +1,7 @@
 # Free domain and certificate — do it yourself
 
+[فارسی — نسخه فارسی](02-free-domain-and-cert.fa.md)
+
 Goal: your own domain, DNS you control, and a real certificate for the `t` subdomain used by the WS-TLS inbound.
 
 ## Prerequisites
@@ -65,6 +67,3 @@ The `t` domain certificate is **only for the WS-TLS inbound**. Do not set it as 
 
 Next: [Inbounds](03-inbounds.md).
 
----
-
-[فارسی — نسخه فارسی](02-free-domain-and-cert.fa.md)

@@ -1,5 +1,11 @@
 # VPS SNI Method — Documentation
 
+[فارسی — نسخه فارسی](README.fa.md)
+
+## فارسی
+
+نسخه فارسی این مستندات در فایل [README.fa.md](README.fa.md) قرار می‌گیرد. ترجمه فارسی هر سند از بالای همان سند لینک شده است.
+
 A documentation project for **VPS owners** who want a hard-to-filter VPN setup on their own server, tested against real DPI (deep packet inspection) filtering.
 
 > **Who is this for?** People who own a VPS and run a panel such as 3X-UI on it. The normal SNI method works too, but running it on your own VPS is the catch that increases speed and control: your own exit, your own domain and certificate, no shared donated relays. If you do not own a VPS, other methods exist for normal users; this repository is not for you.
@@ -14,9 +20,9 @@ Three VLESS inbounds on one VPS:
 | `VLESS-TCP-REALITY` | 443 | VLESS + RAW TCP + Reality + Vision flow | Stable exit, chain second hop |
 | `Vless-XHTTP-REALITY` | 8443 | VLESS + XHTTP + Reality, stream-up | Test inbound |
 
-Tested line results (fiber vs mobile):
+Tested line results (Haraval firewall vs Irancell firewall):
 
-| Inbound | Fiber direct | Mobile direct | In proxy chain |
+| Inbound | Haraval firewall direct | Irancell firewall direct | In proxy chain |
 |---|---|---|---|
 | WS-TLS SNI method | ✅ Works | ✅ Works | ✅ Works |
 | TCP Reality | ❌ Filtered | ✅ Works | ✅ Works |
@@ -36,7 +42,7 @@ Backups when direct dies: [MeshGate](https://github.com/mrazoriginal/MeshGate-VP
 ## Honest limits
 
 - Nothing is unfilterable. A working config can die within ~48 hours; the 48-hour survival test is the real pass mark.
-- Results depend on your ISP and line. Fiber and mobile behave differently; test on your own line.
+- Results depend on your ISP and line. Haraval firewall and Irancell firewall behave differently; test on your own line.
 - A free domain can be paused or revoked. Keep backups ready.
 - This is documentation only. It does not operate a VPN service and contains no servers, accounts, or client configs.
 - Check your local laws and your provider's terms before use.
@@ -49,6 +55,3 @@ Never share screenshots of panel Security/Advanced tabs, private keys, UUIDs, se
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) and [LICENSE](LICENSE).
 
----
-
-[فارسی — نسخه فارسی](README.fa.md)

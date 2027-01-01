@@ -1,12 +1,14 @@
 # SNI method setup — do it yourself
 
+[فارسی — نسخه فارسی](04-sni-method-setup.fa.md)
+
 Prerequisites: [domain + certificate](02-free-domain-and-cert.md) done, [WS-TLS inbound](03-inbounds.md) created and proven in chain mode, PattN or PattNG installed on your phone.
 
 ## Step 1 — Find a clean IP
 
 A clean IP is an address your ISP does not block for this shape. Rules:
 
-- Test from your own line. Fiber and mobile differ; an IP clean on one can be dead on the other.
+- Test from your own line. Haraval firewall and Irancell firewall differ; an IP clean on one can be dead on the other.
 - Ping-clean does not prove TLS/WebSocket usable. The real test is the full config connecting and passing traffic.
 - Expect clean IPs to die. Keep a short list of tested spares.
 
@@ -44,13 +46,13 @@ This only changes the address written into generated config links. It does not p
 dialMode=Decoy222.auto.chatgpt.com
 ```
 
-3. Connect direct, chain off, on fiber first.
+3. Connect direct, chain off, on Haraval firewall first.
 
 **Verify:** connects, exit IP is your VPS, speed usable, session stable at least 10 minutes including upload.
 
 ## Step 4 — The 48-hour survival test
 
-A same-hour success proves little; shapes get classified. Use the config normally and retest at 24h and 48h, peak hour included, fiber and mobile separately. Surviving 48h on your line is the pass mark. If it dies, change one variable at a time: clean IP first, then decoy name class, then path. Do not rebuild everything at once.
+A same-hour success proves little; shapes get classified. Use the config normally and retest at 24h and 48h, peak hour included, Haraval firewall and Irancell firewall separately. Surviving 48h on your line is the pass mark. If it dies, change one variable at a time: clean IP first, then decoy name class, then path. Do not rebuild everything at once.
 
 ## Step 5 — When the clean IP dies
 
@@ -65,10 +67,7 @@ A same-hour success proves little; shapes get classified. Use the config normall
 | `SNI-WS` config missing | External Proxy JSON invalid or subscription not updated |
 | Connects in chain only | Clean IP or shape filtered direct; new clean IP, check `dialMode` spelling |
 | TLS error | SNI/Host/cert mismatch; recheck Step 2 values against certificate name |
-| Works mobile, dead fiber | Normal line difference; fiber needs clean IP + decoy exactly right, or use backups |
+| Works Irancell firewall, dead Haraval firewall | Normal line difference; Haraval firewall needs clean IP + decoy exactly right, or use backups |
 
 Backups: [MeshGate and proxy chain](05-backups-meshgate-and-chain.md). Dead paths to avoid: [What doesn't work](06-what-doesnt-work.md).
 
----
-
-[فارسی — نسخه فارسی](04-sni-method-setup.fa.md)
