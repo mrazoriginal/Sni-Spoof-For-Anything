@@ -17,7 +17,14 @@ A clean IP is an address your ISP does not block for this shape. Rules:
 
 The clean IP used in testing was found by scanning candidate CDN anycast addresses from the test line itself and keeping only addresses that completed the full TLS + WebSocket + traffic test, not just ping. A working clean IP is per-ISP: one found on Haraval firewall may be dead on Irancell firewall and the reverse.
 
-Do not publish a working clean IP in a public repository: publishing burns it for everyone, including you. Find yours like this:
+Tested clean IP / range:
+
+```text
+188.114.99.0
+dialMode=Decoy222.auto.chatgpt.com
+```
+
+Use `188.114.99.0` as the clean-IP starting point / scan range for your line, with the decoy value above. Clean IPs die and are per-ISP, so if this one is dead on your line, find yours like this:
 
 1. Take candidate clean-IP ranges from community clean-IP scanners/tools for your ISP, or addresses your existing resistant configs already use.
 2. Test each candidate as the `SNI-WS` address with your `t` domain SNI/Host and the `dialMode` decoy appended.
